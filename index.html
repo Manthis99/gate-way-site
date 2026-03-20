@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael Proctor.co | Welcome</title>
+  <meta name="description" content="Welcome to Michael Proctor.co. I offer wedding storytelling and strategic creative direction. What brings you here today?" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts for both sides -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            creativeBg: '#1A1A1A',
+            creativeText: '#F5F4F0',
+            creativeAccent: '#D4C3A3',
+            creativeMuted: '#8F8F8A',
+            creativeMoss: '#5C6150',
+            creativeClay: '#8C5A48',
+            
+            weddingBg: '#F2F0E9',
+            weddingText: '#1A1A1A',
+            weddingAccent: '#CC5833',
+            weddingMoss: '#2E4036',
+          },
+          fontFamily: {
+            weddingHeading: ['Plus Jakarta Sans', 'Outfit', 'sans-serif'],
+            weddingDrama: ['Cormorant Garamond', 'serif'],
+            weddingData: ['IBM Plex Mono', 'monospace'],
+            weddingBody: ['Outfit', 'sans-serif'],
+            
+            creativeHeading: ['Playfair Display', 'serif'],
+            creativeBody: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: #1A1A1A;
+    }
+
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0, 0 1 0 0 0, 0 0 1 0 0, 0 0 0 0.5 0' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    .split-container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    @media (min-width: 1024px) {
+      .split-container {
+        flex-direction: row;
+        height: 100vh;
+        overflow: hidden;
+      }
+      .panel {
+        flex: 1;
+        overflow-y: auto;
+      }
+      .split-container:hover .panel:not(:hover) {
+        opacity: 0.85;
+        filter: saturate(0.85);
+      }
+      .panel {
+        transition: opacity 0.5s ease, filter 0.5s ease, background-color 0.5s ease;
+      }
+    }
+
+    .panel::-webkit-scrollbar {
+      width: 6px;
+    }
+    .panel::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .panel::-webkit-scrollbar-thumb {
+      background: rgba(128, 128, 128, 0.2);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-black/20">
+
+  <div class="noise-overlay"></div>
+
+  <!-- Gateway Welcome Header -->
+  <div class="fixed top-8 left-1/2 -translate-x-1/2 z-40 bg-black/60 backdrop-blur-2xl border border-white/10 rounded-[2rem] px-8 py-5 shadow-2xl text-center pointer-events-none w-[90%] max-w-[28rem] transition-all">
+    <span class="block font-creativeBody text-[0.6rem] tracking-[0.2em] uppercase text-white/50 mb-2 font-semibold">Welcome to michaelproctor.co</span>
+    <h1 class="font-creativeHeading text-3xl font-medium text-white tracking-tight leading-snug">
+      I offer two distinct services.<br/> <span class="text-creativeAccent italic">What brings you here?</span>
+    </h1>
+  </div>
+
+  <main class="split-container">
+    
+    <!-- LEFT: WEDDING SITE VIBE -->
+    <a href="https://wedding.michaelproctor.co/" class="panel group relative bg-black text-weddingBg flex flex-col justify-center px-8 py-24 pt-48 lg:pt-32 lg:p-16 xl:p-24 transition-colors duration-500 hover:bg-[#0a0a0a] border-b lg:border-b-0 lg:border-r border-white/5 cursor-pointer text-left no-underline overflow-hidden selection:bg-weddingAccent/30">
+      
+      <!-- PROMINENT IMAGE BACKGROUND -->
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="assets/A7309658.jpg" alt="Wedding visual" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+        <!-- Dark gradient overlay to let the image shine while keeping cream text perfectly legible -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10"></div>
+      </div>
+
+      <div class="relative z-10 max-w-xl mx-auto w-full lg:ml-auto lg:mr-8 xl:mr-16 mt-auto lg:mt-0">
+        <!-- Eyebrow -->
+        <p class="font-weddingData text-[#E8AE95] text-[0.75rem] uppercase tracking-widest mb-6 flex items-center gap-3">
+          <span class="w-6 h-[1px] bg-[#E8AE95]"></span>
+          Wedding Films + Photos
+        </p>
+
+        <!-- Heading -->
+        <h2 class="font-weddingHeading font-bold text-5xl lg:text-5xl xl:text-6xl leading-[1.05] tracking-tight mb-6 text-weddingBg transition-transform duration-500 group-hover:-translate-y-1 drop-shadow-lg">
+          For couples who want their day to feel<br />
+          <span class="font-weddingDrama italic font-medium text-[#E8AE95] mt-2 inline-block">beautifully real.</span>
+        </h2>
+
+        <!-- Simplified Body -->
+        <p class="font-weddingBody text-lg mt-8 text-weddingBg/90 leading-relaxed font-normal drop-shadow-md">
+          Honest, cinematic wedding storytelling focused on presence, emotion, and legacy.
+        </p>
+
+        <!-- Action -->
+        <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center mt-10">
+          <span class="inline-flex items-center justify-center px-8 py-4 bg-weddingBg text-weddingMoss rounded-full font-weddingHeading font-semibold text-[0.95rem] transition-all duration-300 group-hover:bg-[#EAE7DF] group-hover:scale-[1.03] shadow-2xl shadow-black/50 w-full sm:w-auto">
+            I'm here for wedding work
+          </span>
+        </div>
+      </div>
+    </a>
+
+
+    <!-- RIGHT: CREATIVE SITE VIBE -->
+    <a href="https://www.michaelproctor.co/" class="panel group relative bg-creativeBg text-creativeText flex flex-col justify-center px-8 py-24 pt-32 lg:p-16 xl:p-24 transition-colors duration-500 hover:bg-[#111111] cursor-pointer text-left no-underline border-t lg:border-t-0 border-creativeText/5">
+      
+      <!-- Subtle noise/texture overlay -->
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-creativeAccent/5 rounded-full blur-[120px] pointer-events-none transition-opacity duration-700 group-hover:opacity-100 opacity-60"></div>
+      <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-creativeMoss/10 rounded-full blur-[100px] pointer-events-none transition-opacity duration-700 group-hover:opacity-100 opacity-60"></div>
+
+      <div class="relative z-10 max-w-xl mx-auto w-full lg:mr-auto lg:ml-8 xl:ml-16 selection:bg-creativeMoss/60">
+        <!-- Eyebrow -->
+        <p class="font-creativeBody text-creativeAccent text-[0.75rem] uppercase tracking-[0.2em] mb-6 flex items-center gap-3 font-semibold">
+          <span class="w-6 h-[1px] bg-creativeAccent"></span>
+          Creative Strategy + Direction
+        </p>
+
+        <!-- Heading -->
+        <h2 class="font-creativeHeading text-5xl lg:text-5xl xl:text-6xl leading-[1.05] tracking-tight mb-8 text-creativeText font-medium transition-transform duration-500 group-hover:-translate-y-1 block">
+          For teams that need clearer messaging,<br/>
+          <span class="italic text-creativeAccent">stronger creative.</span>
+        </h2>
+
+        <!-- Simplified Body -->
+        <p class="font-creativeBody text-lg mt-8 text-creativeMuted leading-relaxed font-light">
+          Strategic direction for brands and founders who need clarity before they spend more energy.
+        </p>
+
+        <!-- Action -->
+        <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center mt-10">
+          <span class="inline-flex items-center justify-center px-8 py-4 bg-transparent border border-creativeAccent text-creativeAccent rounded-full font-creativeBody font-medium text-[0.95rem] transition-all duration-300 group-hover:bg-creativeAccent group-hover:text-creativeBg group-hover:scale-[1.03] shadow-lg shadow-transparent group-hover:shadow-creativeAccent/20 w-full sm:w-auto">
+            I'm here for professional work
+          </span>
+        </div>
+      </div>
+    </a>
+
+  </main>
+
+</body>
+</html>
